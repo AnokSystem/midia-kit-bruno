@@ -5,11 +5,11 @@ import folhitaLogo from "@/assets/folhita-logo.png";
 
 const Contact = () => {
   const handleWhatsApp = () => {
-    window.open("https://wa.me/5573999896077", "_blank");
+    window.open("https://wa.me/5573981165667", "_blank");
   };
 
   const handleCall = () => {
-    window.open("tel:+5573999896077", "_blank");
+    window.open("tel:+5573981165667", "_blank");
   };
 
   const handleSocial = (platform: string) => {
@@ -50,7 +50,7 @@ const Contact = () => {
               </div>
               <h3 className="text-xl font-semibold mb-2 text-foreground">WhatsApp</h3>
               <p className="text-sm text-brand-cyan mb-2">Vendedor: Weslei Rodrigues</p>
-              <p className="text-3xl font-bold text-brand-green mb-6">(73) 99989-6077</p>
+              <p className="text-3xl font-bold text-brand-green mb-6">(73) 98116-5667</p>
               <div className="space-y-3">
                 <Button 
                   variant="whatsapp" 
