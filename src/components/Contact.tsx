@@ -49,7 +49,7 @@ const Contact = () => {
                 <MessageCircle className="w-8 h-8 text-green-500" />
               </div>
               <h3 className="text-xl font-semibold mb-2 text-foreground">WhatsApp</h3>
-              <p className="text-sm text-brand-cyan mb-2">Vendedor: Weslei Rodrigues</p>
+              <p className="text-sm text-brand-cyan mb-2">Vendedor: Bruno Fragonard</p>
               <p className="text-3xl font-bold text-brand-green mb-6">(73) 98116-5667</p>
               <div className="space-y-3">
                 <Button 
