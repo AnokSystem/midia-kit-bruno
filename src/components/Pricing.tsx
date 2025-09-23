@@ -71,13 +71,13 @@ const Pricing = () => {
           </h2>
           
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-8">
-            Direcionada para <span className="text-brand-green font-semibold">Itamaraju - BA</span>
+            Direcionada para <span className="text-brand-green font-semibold">Eunápolis - BA</span>
           </p>
 
           <div className="flex items-center justify-center space-x-4 text-sm text-muted-foreground">
             <div className="flex items-center space-x-2">
               <MapPin className="w-4 h-4 text-brand-cyan" />
-              <span>Praça Castelo Branco</span>
+              <span>BR367 e BR101</span>
             </div>
             <div className="flex items-center space-x-2">
               <Calendar className="w-4 h-4 text-brand-green" />
